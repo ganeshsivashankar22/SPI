@@ -1,0 +1,53 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+C:\v25ce1g5\ARM\SPI\spi.uvproj
+Project File Date:  11/10/2025
+
+<h2>Output:</h2>
+Build target 'Target 1'
+assembling Startup.s...
+compiling spi.c...
+spi.c(7): warning:  #550-D: variable "f" was set but never used
+spi.c(31): error:  #20: identifier "adcval" is undefined
+spi.c(25): warning:  #177-D: variable "adcvalue" was declared but never referenced
+spi.c(42): warning:  #1-D: last line of file ends without a newline
+spi.c(37): warning:  #550-D: variable "stat" was set but never used
+Target not created
+Build target 'Target 1'
+compiling spi.c...
+spi.c(7): warning:  #550-D: variable "f" was set but never used
+spi.c(32): error:  #20: identifier "adcval" is undefined
+spi.c(25): warning:  #550-D: variable "adcvalue" was set but never used
+spi.c(42): warning:  #1-D: last line of file ends without a newline
+spi.c(37): warning:  #550-D: variable "stat" was set but never used
+Target not created
+Build target 'Target 1'
+compiling spi.c...
+spi.c(7): warning:  #550-D: variable "f" was set but never used
+spi.c(42): warning:  #1-D: last line of file ends without a newline
+spi.c(37): warning:  #550-D: variable "stat" was set but never used
+linking...
+Program Size: Code=2596 RO-data=16 RW-data=0 ZI-data=1256  
+FromELF: creating hex file...
+"spi.axf" - 0 Error(s), 3 Warning(s).
+Build target 'Target 1'
+compiling spi.c...
+spi.c(7): warning:  #550-D: variable "f" was set but never used
+spi.c(43): warning:  #1-D: last line of file ends without a newline
+spi.c(38): warning:  #550-D: variable "stat" was set but never used
+linking...
+Program Size: Code=2600 RO-data=16 RW-data=0 ZI-data=1256  
+FromELF: creating hex file...
+"spi.axf" - 0 Error(s), 3 Warning(s).
+Build target 'Target 1'
+compiling spi.c...
+spi.c(7): warning:  #550-D: variable "f" was set but never used
+spi.c(43): warning:  #1-D: last line of file ends without a newline
+spi.c(38): warning:  #550-D: variable "stat" was set but never used
+linking...
+Program Size: Code=2600 RO-data=16 RW-data=0 ZI-data=1256  
+FromELF: creating hex file...
+"spi.axf" - 0 Error(s), 3 Warning(s).
